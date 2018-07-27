@@ -3,8 +3,6 @@
 Conjunto de ferramentas desenvolvidas para automatização de voos de Veículos Aéreos Não-Tripulados (VANTs).
 Entre os principais sistemas aqui desenvolvidos podemos citar o sistema MOSA e o sistema IFA. O sistema desenvolvido dá suporte aos sistemas operacionais Linux, Mac OS X e Windows.
 
-![](./Figures/logo-uav-toolkit.png)
-
 ## Visão Geral
 
 Nesse projeto podemos encontrar os seguintes diretórios:
